@@ -7,7 +7,9 @@ For gender non-binary children of an opposite sex couple, the mother's name come
  
 * She/Her/Hers --- "dau"  
 * He/Him/His --- "son"  
-* They/Them/Theirs (and other non-binary pronouns) --- "chi"
+* They/Them/Theirs (and other non-binary pronouns) --- "chi"  
+
+Examples: Rhidian Ambrose Lysason, Adalyn Sage Regindau, Natania Jale Minachi
 
 ## Tyfellite Traditional Naming
 People in Tyfell follow one of two naming systems. The Moscian system is the more common of the two and is the traditional system of the Moscian ethinic group that is from the Tyfellite region. Under this system, people have two part names as follows:  
@@ -33,4 +35,8 @@ People in Tyfell follow one of two naming systems. The Moscian system is the mor
     * "cedi": "afternoon"/"during the daytime"
     * "domar": "at dusk"
     * "sela": "at night"
-    * "besad": "at midnight"
+    * "besad": "at midnight"  
+
+Examples:  
+Tyfellite: Neasa of Farvenfell
+Baska: Monkasi Fen Eba Sela
