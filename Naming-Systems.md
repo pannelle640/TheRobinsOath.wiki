@@ -38,5 +38,5 @@ People in Tyfell follow one of two naming systems. The Moscian system is the mor
     * "besad": "at midnight"  
 
 Examples:  
-Tyfellite: Neasa of Farvenfell
+Tyfellite: Neasa of Farvenfell  
 Baska: Monkasi Fen Eba Sela
