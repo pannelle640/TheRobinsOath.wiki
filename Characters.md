@@ -1,4 +1,4 @@
-_***Main Characters***_
+## Main Characters
 
 **Prince Rhidian of Silverthorn**\
    _Gender:_ Male\
@@ -14,5 +14,4 @@ _***Main Characters***_
 **Elara Kierana Jahendau**\
 **Crown Princess Helda of Silverthorn**\
 **Yerik Gren Wevlynson**
-
-_***Secondary Characters***_
+## Secondary Characters
