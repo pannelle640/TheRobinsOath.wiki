@@ -13,5 +13,19 @@
 **Adalyn Sage Regindau**\
 **Elara Kierana Jahendau**\
 **Crown Princess Helda of Silverthorn**\
-**Yerik Gren Wevlynson**
+**Yerik Gren Wevlynson**\
+**Mairi Calyn Olsendau**
+
 ## Secondary Characters
+
+**King Ambrose of Silverthorn**\
+**Queen Lysa of Swordbriar**\
+**Princess Celilla of Silverthorn**\
+**Princess Alva of Silverthorn**\
+**Prince Calendon of Silverthorn**\
+**Princess Kevlyn of Silverthorn**\
+**Akom Ashatori of Osafell**\
+**Royal Marquise Kalena of Nightarrow**\
+**Uma of Wesenfell, Kova of the Talons**\
+**Larch of Mosenell, Soka of the Talons**\
+**Davena Masika Odandau, Poma of the Talons**
