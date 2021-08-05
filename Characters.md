@@ -25,6 +25,7 @@
 **Prince Calendon of Silverthorn**\
 **Princess Kevlyn of Silverthorn**\
 **Akom Ashatori of Osafell**\
+**Ikom Adrel of Trasvell**\
 **Royal Marquise Kalena of Nightarrow**\
 **Uma of Wesenfell, Kova of the Talons**\
 **Larch of Mosenell, Soka of the Talons**\
