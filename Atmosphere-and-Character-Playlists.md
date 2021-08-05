@@ -1,11 +1,1 @@
-### Atmosphere Playlist
-### Rhidian
-### Helda
-### Adalyn
-### Elara
-### Mairi
-### Yerik
-### Seratari
-### Celilla
-### Uma
-### Larch
+[Playlist Document](https://docs.google.com/spreadsheets/d/1bKMy9aXHZtRgDSIkMOq6rRIpQn9kRs9zQcAJMewl_70/edit?usp=sharing)
