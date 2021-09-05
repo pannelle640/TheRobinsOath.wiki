@@ -7,3 +7,6 @@
 
 ### Aberoki Border Map
 ![](https://github.com/pannelle640/TheRobinsOath/blob/bc56a56e4dc2f9c8ca785f5230d1a16545c62c2d/IMG_0079.png)
+
+### Almevia Environment Name
+![](https://github.com/pannelle640/TheRobinsOath/blob/bc56a56e4dc2f9c8ca785f5230d1a16545c62c2d/IMG_0080.png)
