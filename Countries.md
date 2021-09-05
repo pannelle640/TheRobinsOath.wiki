@@ -1,5 +1,5 @@
 ## Existing Countries:
-### Almeria
+### Almevia
 **Region:** Northwest  
 **Climate/Biomes:** Temperate Rainforest, Boreal Forest (wet, generally cold, evergreen forests, extreme daytime hour shifts by season)  
 **Primary Ethnic Group:** Savian  
@@ -16,7 +16,7 @@
 **Climate/Biomes:** Temperate Rainforest, Hills, Grasslands (moderately wet, mixed forests, thick undergrowth)  
 **Primary Ethnic Group:** Tyfellite (Moscian)  
 **Primary Religious Faith:** Stoshi  
-### Sutheri
+### Pyre
 ## Former Countries:
 ### Nestesia
 ### Fenran
