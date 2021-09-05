@@ -15,17 +15,6 @@
 **Region:** East Central  
 **Climate/Biomes:** Temperate Rainforest, Hills, Grasslands (moderately wet, mixed forests, thick undergrowth)  
 **Primary Ethnic Group:** Tyfellite (Moscian)  
-**Primary Religious Faith:** Stoshi  
+**Primary Religious Faith:** Stoshi 
+ 
 ### Pyre
-## Former Countries:
-### Nestesia
-### Fenran
-### Anral
-### Komeria
-### Jebian Union
-### Ambres
-### Vadren
-### Enderia
-### Linesa
-### Vydell
-### Mavan
